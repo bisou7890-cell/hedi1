@@ -1,0 +1,4 @@
+cd /workspace/solana-token-platform
+git init && git add . && git commit -m "Production Ready"
+git remote add origin YOUR_GITHUB_REPO
+git push -u origin main
